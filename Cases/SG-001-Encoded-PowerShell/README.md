@@ -198,7 +198,7 @@ Key lessons:
 
 ## 9. Evidence
 
-The following screenshots were collected during the lab and final validation. Relative links target the filenames shown in the local project folder. Review all evidence before publishing; the optional decode screenshot is not required to reproduce the analysis.
+The following screenshots document the detection configuration, security event investigation and validation results collected during controlled testing in the ShieldGuard SOC Lab.
 
 | Evidence | Screenshot |
 |---|---|
@@ -208,7 +208,6 @@ The following screenshots were collected during the lab and final validation. Re
 | One matching ordinary PowerShell event | [04-negative-raw-event.webp](evidence/04-negative-raw-event.webp) |
 | Findings: no matching negative-control finding | [05-negative-no-findings.png](evidence/05-negative-no-findings.png) |
 | Additional Dashboard view: no matching finding | [05a-negative-dashboard-no-findings.webp](evidence/05a-negative-dashboard-no-findings.webp) |
-| Optional additional screenshot of the non-executing Base64 decode | `06-decoded-command.png` (add if captured) |
 | YAML rule displayed in Wazuh Custom space | [07-rule-yaml-view.webp](evidence/07-rule-yaml-view.webp) |
 
 ### Positive detection evidence
