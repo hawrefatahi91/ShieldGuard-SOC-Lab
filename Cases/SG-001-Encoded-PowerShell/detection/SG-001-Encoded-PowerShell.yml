@@ -1,0 +1,49 @@
+id: 2e39ec98-3779-4fdd-a608-b538526c2a02
+logsource:
+  product: shieldguard_soc
+  category: process_creation
+tags:
+  - attack.execution
+  - attack.t1059.001
+falsepositives:
+  - Legitimate administrative scripts
+  - Authorized IT automation
+  - Security testing
+level: medium
+status: experimental
+enabled: true
+detection:
+  condition: selection
+  selection:
+    process.name: powershell.exe
+    event.action: started
+    event.dataset: sysmon
+    process.command_line|contains: '-EncodedCommand'
+metadata:
+  title: SG-001 - Encoded PowerShell Execution
+  author: Hawre Fatahi
+  description: >-
+    Detects PowerShell process creation with encoded commands requiring further
+    investigation.
+  references:
+    - https://attack.mitre.org/techniques/T1059/001/
+  documentation: ''
+  supports:
+    - windows
+  modified: '2026-12-17T21:07:46Z'
+mitre:
+  technique:
+    name:
+      - Command and Scripting Interpreter
+    id:
+      - T1059
+  subtechnique:
+    name:
+      - PowerShell
+    id:
+      - T1059.001
+  tactic:
+    name:
+      - Execution
+    id:
+      - TA0002
